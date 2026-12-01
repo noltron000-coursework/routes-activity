@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Instructions
 1. type in `nodemon` in terminal at root of project.
 2. visit `localhost:3000`.
